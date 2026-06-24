@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState, type TouchEvent } from "react";
 import { AnimatePresence, motion, type Variants } from "framer-motion";
-import { 
-  ArrowUpRight, 
-  Mail, 
+import {
+  ArrowUpRight,
+  Mail,
   Linkedin, 
   Phone, 
   Menu, 
@@ -17,7 +17,11 @@ import {
   Award,
   Compass
 } from "lucide-react";
-const nataliaPortrait = "../assets/images/natalia.jpeg";
+import nataliaPortrait from "../assets/images/natalia.jpeg";
+import acaiSanVideo from "../assets/videos/acai_san.mp4";
+import nolaVideo from "../assets/videos/nola.mp4";
+import scrapbookVideo from "../assets/videos/scrapbook.mp4";
+import skinCodeVideo from "../assets/videos/skin_code.mp4";
 import ProjectVideo from "./ProjectVideo";
 
 type Direction = 1 | -1;
@@ -399,28 +403,28 @@ export default function PortfolioSlider() {
       title: "Scrapbook Studio",
       categories: ["Brand Strategy", "Graphic Design", "Market Research"],
       description: "Created a small Branding Studio focused on handcrafted and human creativity. Carried out the market and competitor research, developed the studio's strategy and branding. “In an industry (& world) leaning toward automation, we choose to start offline and by hand.”",
-      video: "/src/assets/videos/scrapbook.mp4"
+      video: scrapbookVideo
     },
     {
       id: "proj2",
       title: "Skin Code",
       categories: ["Brand Strategy", "Advertising", "Market Research", "Graphic Design", "Product Design"],
       description: "Created a skincare brand based on simplicity, clarity and motion. Designed the branding, products and strategy. “Skin Code was made for people who live in motion, for those who don't hit pause to take care of themselves, because they shouldn't have to.”",
-      video: "/src/assets/videos/skin_code.mp4"
+      video: skinCodeVideo
     },
     {
       id: "proj3",
       title: "New Orleans Jazz and Heritage Festival",
       categories: ["Brand Strategy", "Graphic Design", "Market Research"],
       description: "Rebranded a festival that celebrates culture, heritage and jazz to appeal to a younger audience while preserving its cultural essence. Researched the history and cultural meaning of the festival, built a bold cohesive visual system, used typography and color to express rhythm and movement, and created a vibrant, contemporary identity grounded in heritage.",
-      video: "/src/assets/videos/nola.mp4"
+      video: nolaVideo
     },
     {
       id: "proj4",
       title: "Acai San",
       categories: ["Brand Strategy", "Graphic Design", "Market Research"],
       description: "Rebranding an existing acai corner in Madrid to strengthen its brand positioning in a saturated market. What if we could bring cities the warmth and energetic community of tropical living, all year long? A tropical-inspired healthy escape where people recharge, connect and share an active lifestyle.",
-      video: "/src/assets/videos/acai_san.mp4"
+      video: acaiSanVideo
     }
   ];
 
