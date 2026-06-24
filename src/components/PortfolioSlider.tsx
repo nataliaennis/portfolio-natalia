@@ -17,7 +17,7 @@ import {
   Award,
   Compass
 } from "lucide-react";
-const nataliaPortrait = "/src/assets/images/natalia.jpeg";
+const nataliaPortrait = "../assets/images/natalia.jpeg";
 import ProjectVideo from "./ProjectVideo";
 
 type Direction = 1 | -1;
